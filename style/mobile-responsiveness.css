@@ -2,30 +2,8 @@
   .primary-nav {
     width: 90%;
   }
-  .nav-menu {
-    gap: 22px;
-  }
-  .nav-menu ul {
-    gap: 16px;
-  }
-  .hero-section {
-    padding-inline: 5%;
-  }
-  .workflow-body {
-    grid-template-columns: 1.35fr 0.65fr;
-  }
-  .service-grid article {
-    padding: 28px;
-  }
-}
-
-@media (max-width: 760px) {
-  .site-header,
-  .primary-nav {
-    height: 68px;
-  }
-  .nav-brand {
-    width: 120px;
+  .site-header {
+    position: relative;
   }
   .menutoggle {
     width: 42px;
@@ -35,7 +13,6 @@
     align-items: center;
     justify-content: center;
     gap: 5px;
-    order: 2;
     color: #fff;
     background: transparent;
     border: 1px solid rgba(255, 255, 255, 0.14);
@@ -62,7 +39,7 @@
   .nav-menu.is-open {
     position: absolute;
     z-index: 100;
-    top: 68px;
+    top: 100%;
     left: 0;
     right: 0;
     display: flex;
@@ -88,6 +65,25 @@
     height: 46px;
     display: grid;
     place-items: center;
+  }
+  .hero-section {
+    padding-inline: 5%;
+  }
+  .workflow-body {
+    grid-template-columns: 1.35fr 0.65fr;
+  }
+  .service-grid article {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header,
+  .primary-nav {
+    height: 68px;
+  }
+  .nav-brand {
+    width: 120px;
   }
 
   .hero-section {
