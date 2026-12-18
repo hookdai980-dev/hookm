@@ -113,6 +113,7 @@
   }
   .hero-actions .button {
     flex: 1 1 180px;
+    font-size: 1.0rem;
   }
   .hero-checks {
     flex-wrap: wrap;
@@ -223,10 +224,11 @@
     font-size: 2.85rem;
   }
   .hero-actions {
-    flex-direction: inline-flex;
+    flex-wrap: wrap;
   }
   .hero-actions .button {
     width: 100%;
+    display: inline-flex;
   }
   .hero-checks {
     flex-direction: column;
