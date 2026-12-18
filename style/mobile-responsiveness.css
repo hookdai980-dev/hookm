@@ -109,7 +109,7 @@
     font-size: 1rem;
   }
   .hero-actions {
-    flex-wrap: wrap;
+    display: inline-flex;
   }
   .hero-actions .button {
     flex: 1 1 180px;
@@ -129,6 +129,8 @@
   .workflow-body {
     grid-template-columns: 1fr;
   }
+
+
   .workflow-main {
     border-right: 0;
   }
@@ -221,7 +223,7 @@
     font-size: 2.85rem;
   }
   .hero-actions {
-    flex-direction: column;
+    flex-direction: inline-flex;
   }
   .hero-actions .button {
     width: 100%;
